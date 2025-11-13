@@ -60,7 +60,7 @@ func AllReservationsHandler(service interfaces.EvenementService) http.HandlerFun
             })
             return
         }
-
+        
         allreservations, err := service.GetAllReservationsFor(id_evenement)
         if err != nil {
             w.Header().Set("Content-Type", "application/json")
